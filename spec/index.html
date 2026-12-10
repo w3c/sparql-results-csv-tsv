@@ -189,7 +189,7 @@
     <p>Systems providing these formats should note that the content types are <code>text/csv</code> for CSV and 
       <code>text/tab-separated-values</code> for TSV. Being <code>text/*</code>, the default character set
       is US-ASCII. The <code>charset</code> parameter SHOULD be used in
-      conjunction with SPARQL Results; UTF-8 is recommended; giving us <code>text/csv; charset=utf-8</code> and
+      conjunction with SPARQL Results; UTF-8 SHOULD be used; giving us <code>text/csv; charset=utf-8</code> and
       <code>text/tab-separated-values; charset=utf-8</code>.</p>
     <p>The end-of-line in CSV is <code>CRLF</code>, i.e., Unicode codepoints 13 (<code>U+000D</code>) and 10 (<code>U+000A</code>).</p>
     <p>The end-of-line in TSV is <code>EOL</code>, i.e., Unicode codepoint 10 (<code>U+000A</code>).</p>
@@ -382,6 +382,7 @@ _:blank1&lt;TAB&gt;123</pre>
       <ul>
         <li>Allow triple terms to be expressed in <a href="#csv-terms" class="sectionRef"></a> and <a href="#tsv-terms" class="sectionRef"></a></li>
         <li>Support directional language-tagged strings in <a href="#csv-terms" class="sectionRef"></a> and <a href="#tsv-terms" class="sectionRef"></a></li>
+        <li>UTF-8 SHOULD be used (was: recommended)</li>
       </ul>
     </section>
 
