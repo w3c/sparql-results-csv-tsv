@@ -183,9 +183,9 @@
     </section>
     <section id="general-comments">
     <h2>Transmission issues using CSV and TSV Formats</h2>
-    <p>The SPARQL result formats described here conform to the formal specifications of the relevant formats, 
-      Comma Separated values (CSV) [[RFC4180]] 
-      and Tab Separated Value (TSV) [[IANA-TSV]].</p>
+    <p>The SPARQL Results CSV Format conforms to CSV [[RFC4180]]. The SPARQL Results TSV Format follows TSV
+      [[IANA-TSV]], with the extensions defined in this specification. In particular, it supports result
+      tables with zero columns, as described in <a href="#tsv-table" class="sectionRef"></a>.</p>
     <p>Systems providing these formats should note that the content types are <code>text/csv</code> for CSV and 
       <code>text/tab-separated-values</code> for TSV. Being <code>text/*</code>, the default character set
       is US-ASCII. The <code>charset</code> parameter SHOULD be used in
@@ -313,6 +313,10 @@ _:b1,123</pre>
       <p>If a variable is not bound in a row, an empty field is used. Each row MUST
         have the same number of fields, corresponding to the variables listed in the
         first row.</p>
+      <p>If the results table has zero columns, the header line and each solution line MUST be empty.
+        Each of these lines MUST end with an <code>LF</code> (<code>U+000A</code>). After the header, each
+        empty line represents one solution with no bindings. A result with zero columns and no solutions
+        therefore contains exactly one <code>LF</code>.</p>
       </section>
 
       <section id="tsv-terms">
