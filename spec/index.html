@@ -295,7 +295,7 @@ _:b1,123</pre>
     <p>In the SPARQL Results TSV Format, the results table is serialized as one line listing the variables
       in the results, followed by one line for each query solution. All RDF terms used in the format are
       encoded in the format specified by Turtle [RDF12-TURTLE]
-      except that the triple term forms for the lexical part of
+      except that the triple-quoted forms for the lexical part of
       literals MUST NOT be used. These forms would allow raw
       newlines and tabs that are part of the TSV format. A TSV format SPARQL result set must use the
       single quoted literal forms, together with any necessary escapes such as <code>\t</code>, 
@@ -351,9 +351,7 @@ _:b1,123</pre>
       <p>Writing <code>&lt;TAB&gt;</code> for a raw tab character (Unicode code point <code>U+0009</code>):</p>
       <pre class="tsv">?x&lt;TAB&gt;?literal
 &lt;http://example/x&gt;&lt;TAB&gt;"String"
-&lt;http://example/x&gt;&lt;TAB&gt;"String-with-dquote\"" 
-<!--  " Unconfuse ...  -->
-
+&lt;http://example/x&gt;&lt;TAB&gt;"String-with-dquote\""<!--  " Unconfuse ...  -->
 _:blank0&lt;TAB&gt;"Blank node"
 &lt;TAB&gt;"Missing 'x'"
 &lt;TAB&gt;
